@@ -1,4 +1,4 @@
-export const apiOrigin = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
+export const apiOrigin = (import.meta.env.VITE_API_ORIGIN || '').replace(/\/+$/, '');
 
 export async function request(path, { token, method = 'GET', body, signal } = {}) {
   const headers = {};
